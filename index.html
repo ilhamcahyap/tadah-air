@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tadah Hujan, hitung dan manfaatkan air hujan di rumah</title>
+<meta name="description" content="Hitung air hujan yang bisa ditampung dari atap, pantau hujan dan kerawanan banjir di Jawa Barat, dan pelajari cara meresapkannya.">
+<meta name="theme-color" content="#f6f8fa">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230f6f86' d='M12 2c4 5 7 8.500 7 12.500a7 7 0 0 1-14 0C5 10.500 8 7 12 2z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;550;600;650;700&display=swap">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="tetes" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c4 5 7 8.500 7 12.500a7 7 0 0 1-14 0C5 10.500 8 7 12 2z"/></symbol>
+  <symbol id="i-kiri" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-kanan" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-jeda" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol>
+  <symbol id="i-putar" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4l13 8-13 8z"/></symbol>
+  <symbol id="i-cari" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16 16l5 5"/></symbol>
+  <symbol id="i-tambah" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-kurang" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" d="M5 12h14"/></symbol>
+  <symbol id="i-hujan" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 15a4.500 4.500 0 1 1 .6-8.900A6 6 0 0 1 19 8.500 3.300 3.300 0 0 1 18 15M9 17l-1 4M13 17l-1 4M17 18l-1 3"/></symbol>
+  <symbol id="i-peta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21zM12 7.500a2.300 2.300 0 1 1 0 4.600 2.300 2.300 0 0 1 0-4.600z"/></symbol>
+  <symbol id="i-kota" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V9l6-3v15M11 21V4l8 4v13M14.500 11h1M14.500 15h1M8 12v0M8 16v0"/></symbol>
+  <symbol id="i-hitung" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></symbol>
+  <symbol id="i-cerah" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M5 19l1.500-1.500M17.500 6.500L19 5"/></symbol>
+</defs></svg>
+
+<header class="nav lebar">
+  <a class="logo" href="#beranda"><svg style="color:var(--aksen)" aria-hidden="true"><use href="#tetes"/></svg>Tadah Hujan</a>
+  <nav class="menu" id="menu" aria-label="Utama">
+    <span class="geser" aria-hidden="true"></span>
+    <a href="#beranda" class="kini">Beranda</a><a href="#cuaca">Curah hujan</a><a href="#peta">Banjir</a><a href="#edukasi">Edukasi</a><a href="#resapan">Resapan</a><a href="#sponge-city">Sponge City</a>
+  </nav>
+  <div class="kanan"><button class="tbl buka" type="button" aria-expanded="false" aria-controls="menu">Menu</button><a class="tbl garisan" href="#cuaca">Cek cuaca</a><a class="tbl penuh" href="#hitung">Hitung air</a></div>
+</header>
+
+<main>
+<section class="hero lebar" id="beranda">
+  <div class="atas">
+    <div class="teks">
+      <h1>Hujan bukan masalah. Hujan adalah cadangan air.</h1>
+      <p>Cari tahu berapa air hujan yang bisa Anda tampung dari atap rumah, tangki sebesar apa yang pas, dan ke mana sisanya sebaiknya diresapkan.</p>
+      <div class="baris"><a class="tbl penuh" href="#hitung">Hitung air hujan saya</a><a class="tbl" href="#edukasi">Pelajari caranya</a></div>
+    </div>
+    <div class="pentas" id="pentas">
+      <canvas id="cincin" aria-hidden="true"></canvas>
+      <svg class="tangga" viewBox="0 0 202 167" role="img" aria-label="Tangki penampung air hujan di samping rumah bata">
+        <path d="M.5 167V94q0-9 9-9H40q6 0 6-6V51q0-9 9-9H91q6 0 6-6V9.500q0-9 9-9h86.500q9 0 9 9V167z" fill="#fbfcfd" stroke="#a9b9cb" stroke-width=".7"/>
+        <clipPath id="c-tangga"><path d="M10 167V100q0-5 5-5H50q6 0 6-6V58q0-6 6-6H101q6 0 6-6V15q0-5 5-5H187q5 0 5 5V152q0 5-5 5H15q-5 0-5-5z"/></clipPath><image href="foto/tangki.webp" x="10" y="10" width="182" height="147" preserveAspectRatio="xMidYMid slice" clip-path="url(#c-tangga)"/>
+      </svg>
+      <div class="kotak kt k1" data-d="14"><span>Air tertampung</span><b class="angka"><i id="h1" style="font-style:normal">18.000</i> L</b><small>per bulan</small></div>
+      <div class="kotak kt k2" data-d="-18"><span>Cukup untuk</span><b class="angka"><i id="h2" style="font-style:normal">90</i> hari</b><small>empat orang, selain minum dan masak</small></div>
+      <div class="kotak kt k3" data-d="9"><span>Sisa untuk diresapkan</span><b class="angka"><i id="h3" style="font-style:normal">12.000</i> L</b><small>per bulan</small></div>
+    </div>
+  </div>
+  <div class="kotak rel">
+    <div class="pilih" id="deras" role="group" aria-label="Curah hujan bulanan">
+      <button type="button" data-mm="100" aria-pressed="false">Rendah</button><button type="button" data-mm="250" aria-pressed="true">Menengah</button><button type="button" data-mm="400" aria-pressed="false">Tinggi</button><button type="button" data-mm="600" aria-pressed="false">Sangat tinggi</button>
+      <span class="ket">Hujan <b id="hmm">250</b> mm sebulan, atap seng 80 m²</span>
+    </div>
+    <button class="bulat jeda" type="button" aria-label="Jeda animasi"><svg><use href="#i-jeda"/></svg></button>
+  </div>
+</section>
+
+<section class="lebar" aria-labelledby="jm">
+  <div class="manfaat">
+    <div class="kotak w m-"><span class="cip">Waspadai</span><h3>Pantau sebelum air naik</h3><p>Perhatikan cuaca ekstrem, sesuaikan pemakaian air dengan pola hujan di daerah Anda, dan cek apakah wilayah Anda rawan banjir.</p></div>
+    <div class="j m-"><canvas id="riak" aria-hidden="true"></canvas><h2 id="jm">Tampung, resapkan, waspadai</h2></div>
+    <div class="kotak t m-" style="--t:.1s"><div class="foto"><img src="foto/tong.webp" width="825" height="1100" alt="Tong merah penampung air hujan di bawah pipa talang" loading="lazy" style="object-position:50% 45%"></div><div><h3>Tampung</h3><p class="kecil">Simpan air dari atap untuk menyiram tanaman dan kebutuhan harian selain minum dan masak.</p><a class="tbl penuh" href="#hitung">Hitung volumenya</a></div></div>
+    <div class="ka">
+      <div class="n m-" style="--t:.15s"><svg class="bingkai" viewBox="0 0 260 296" role="img" aria-label="Taman resapan yang ditumbuhi rumput tinggi"><path d="M1 15Q1 1 15 1H70q8 0 12 8t12 8H166q8 0 12-8t12-8H245q14 0 14 14V281q0 14-14 14H15Q1 295 1 281z" fill="#fbfcfd" stroke="#a9b9cb" stroke-width="1.100"/><clipPath id="c-takik"><path d="M18 24q0-7 7-7H64q7 0 11 7t11 7H174q7 0 11-7t11-7H235q7 0 7 7V172q0 7-7 7H25q-7 0-7-7z"/></clipPath><image href="foto/taman.webp" x="18" y="17" width="224" height="162" preserveAspectRatio="xMidYMid slice" clip-path="url(#c-takik)"/></svg><div><h3>Resapkan</h3><p>Biarkan air meresap ke tanah untuk mengisi air tanah dan mengurangi genangan.</p></div></div>
+      <div class="m-" style="--t:.2s"><h3>Mulai dari lokasi Anda</h3><div class="tiga"><a class="kotak" href="#cuaca"><i><svg viewBox="0 0 24 24"><use href="#i-hujan"/></svg></i><div><b>Hujan</b><span>7 hari ke depan</span></div></a><a class="kotak" href="#peta"><i><svg viewBox="0 0 24 24"><use href="#i-peta"/></svg></i><div><b>Banjir</b><span>per kecamatan</span></div></a><a class="kotak" href="#sponge-city"><i><svg viewBox="0 0 24 24"><use href="#i-kota"/></svg></i><div><b>Kota</b><span>Sponge City</span></div></a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="lebar" id="hitung">
+  <div class="kepala m-"><h2>Hitung air hujan yang bisa ditampung</h2><p>Geser data rumah Anda, lalu pilih untuk apa air dipakai. Hasilnya langsung berubah.</p></div>
+  <div class="hitung">
+    <div class="kotak map m-">
+      <div class="tab" role="tablist" aria-label="Data kalkulator"><button type="button" role="tab" id="tb1" aria-controls="tp1" aria-selected="true">Rumah</button><button type="button" role="tab" id="tb2" aria-controls="tp2" aria-selected="false" tabindex="-1">Pemakaian</button></div>
+      <div class="isi" id="tp1" role="tabpanel" aria-labelledby="tb1">
+        <div class="grup"><label class="lab" for="hujan">Curah hujan bulanan <output id="o-hujan"></output></label><input type="range" id="hujan" min="0" max="800" step="10" value="250"></div>
+        <div class="grup"><label class="lab" for="atap">Luas atap <output id="o-atap"></output></label><input type="range" id="atap" min="10" max="300" step="5" value="80"></div>
+        <div class="grup"><span class="lab">Bahan atap</span><div class="opsi" id="bahan"><button type="button" data-k="0.9" aria-pressed="true">Seng atau metal</button><button type="button" data-k="0.8" aria-pressed="false">Genteng</button><button type="button" data-k="0.7" aria-pressed="false">Dak beton</button></div></div>
+        <p class="kecil redup">Curah hujan (mm) × luas atap (m²) × koefisien limpasan. Hujan 1 mm di atap 1 m² menghasilkan 1 liter sebelum dikalikan koefisien.</p>
+      </div>
+      <div class="isi" id="tp2" role="tabpanel" aria-labelledby="tb2" hidden>
+        <div class="grup"><label class="lab" for="orang">Jumlah penghuni <output id="o-orang"></output></label><input type="range" id="orang" min="1" max="10" value="4"></div>
+        <div class="grup"><span class="lab">Dipakai untuk <output id="o-pakai"></output></span><div class="opsi" id="pakai"><label><input class="sr" type="checkbox" value="10" checked>Siram tanaman, 10 L</label><label><input class="sr" type="checkbox" value="20" checked>Toilet, 20 L</label><label><input class="sr" type="checkbox" value="15" checked>Cuci pakaian, 15 L</label><label><input class="sr" type="checkbox" value="5" checked>Cuci kendaraan dan lantai, 5 L</label></div></div>
+        <div class="grup"><label class="lab" for="cadang">Cadangan hari tanpa hujan <output id="o-cadang"></output></label><input type="range" id="cadang" min="1" max="30" value="7"></div>
+        <p class="kecil redup">Angka liter adalah pemakaian per orang per hari.</p>
+      </div>
+    </div>
+    <ul class="hasil" aria-live="polite">
+      <li class="kotak m-"><div><h3>Air tertampung</h3><b class="angka"><i id="r1" style="font-style:normal">0</i> <small>liter sebulan</small></b><p class="kecil redup" id="r1t"></p></div><span class="cip" id="c1"></span><canvas data-g="atap" aria-hidden="true"></canvas></li>
+      <li class="kotak m-" style="--t:.08s"><div><h3>Kebutuhan terpenuhi</h3><b class="angka"><i id="r2" style="font-style:normal">0</i>%</b><p class="kecil redup" id="r2t"></p></div><span class="cip" id="c2"></span><canvas data-g="penuh" aria-hidden="true"></canvas></li>
+      <li class="kotak m-" style="--t:.16s"><div><h3>Tangki yang disarankan</h3><b class="angka"><i id="r3" style="font-style:normal">0</i> <small>liter</small></b><p class="kecil redup" id="r3t"></p></div><span class="cip" id="c3"></span><canvas data-g="drum" aria-hidden="true"></canvas></li>
+    </ul>
+  </div>
+</section>
+
+<section class="lebar" id="cuaca">
+  <div class="judul2 m-"><div class="kepala"><h2>Bagaimana hujan di kota Anda?</h2><p>Cari kabupaten, kota, atau kecamatan di Jawa Barat.</p></div>
+    <div class="cari"><label class="sr" for="kota">Cari wilayah</label><input id="kota" type="text" placeholder="Contoh: Lembang" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="saran" aria-autocomplete="list"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-cari"/></svg><ul class="kotak" id="saran" role="listbox" hidden></ul></div></div>
+  <div class="cuaca">
+    <div class="kotak u m-"><span class="cip" id="w-ket">Memuat</span><h3 id="w-nama">Kota Bandung</h3><p class="redup kecil" id="w-jam" role="status">Mengambil data cuaca.</p>
+      <ul class="tigac"><li><div><span class="kecil redup">Curah hujan</span><b class="angka"><i id="w-hujan" style="font-style:normal">–</i> <small>mm</small></b></div><canvas data-w="hujan" aria-hidden="true"></canvas></li><li><div><span class="kecil redup">Suhu</span><b class="angka"><i id="w-suhu" style="font-style:normal">–</i> <small>°C</small></b></div><canvas data-w="suhu" aria-hidden="true"></canvas></li><li><div><span class="kecil redup">Angin</span><b class="angka"><i id="w-angin" style="font-style:normal">–</i> <small>km/jam</small></b></div><canvas data-w="angin" aria-hidden="true"></canvas></li></ul></div>
+    <div class="kotak o m-" style="--t:.1s"><canvas id="orbit" aria-hidden="true"></canvas></div>
+    <div class="kotak m m-" style="--t:.2s"><div><h3 id="g-judul">Kesiapsiagaan</h3><p id="g-saran" aria-live="polite">Pilih hari untuk melihat saran.</p></div><div class="foto"><img src="foto/cermin.webp" width="1100" height="1100" alt="Permukaan air hujan yang memantulkan pepohonan" loading="lazy"></div></div>
+    <div class="kotak s s1 m-"><h3>24 jam ke depan</h3><div class="ubin" id="jam" tabindex="0" aria-label="Hujan per jam"></div></div>
+    <div class="kotak s s2 m-" style="--t:.08s"><h3>Kota lain</h3><div class="ubin" id="lain"></div></div>
+    <div class="kotak g m-" style="--t:.16s"><h3 id="g-hari">Prakiraan 7 hari</h3><p class="redup">Perkiraan hujan <b class="angka" id="g-mm">–</b> mm sehari</p><div class="geserhari"><button class="bulat muda" type="button" id="hari-" aria-label="Hari sebelumnya"><svg><use href="#i-kiri"/></svg></button><input type="range" id="hari" min="0" max="6" value="0" aria-label="Pilih hari"><button class="bulat" type="button" id="hari+" aria-label="Hari berikutnya"><svg><use href="#i-kanan"/></svg></button></div></div>
+  </div>
+</section>
+
+<section class="lebar" id="peta">
+  <div class="kepala m-"><h2>Peta kerawanan banjir Jawa Barat</h2><p>Arahkan kursor atau ketuk kecamatan untuk melihat kelas kerawanannya.</p></div>
+  <div class="m-">
+    <div class="petak">
+      <div class="bidang"><canvas id="kanvas" role="img" aria-label="Peta kecamatan di Jawa Barat dengan kelas kerawanan banjir"></canvas><div class="zoom"><button class="bulat" type="button" id="z+" aria-label="Perbesar peta"><svg><use href="#i-tambah"/></svg></button><button class="bulat muda" type="button" id="z-" aria-label="Perkecil peta"><svg><use href="#i-kurang"/></svg></button></div></div>
+      <div class="kotak info"><div aria-live="polite"><h3 id="p-nama">Dayeuhkolot</h3><p class="redup" id="p-kab">Bandung</p></div><ul class="batang" id="p-batang"><li style="--w:#d65448"><span>Tinggi <b>0%</b></span><i></i></li><li style="--w:#ecb83e"><span>Sedang <b>0%</b></span><i></i></li><li style="--w:#2e9e7c"><span>Rendah <b>0%</b></span><i></i></li></ul><p class="kecil redup">Bagian luas kecamatan di tiap kelas, dihitung dari data InaRISK. Sisanya tidak punya kelas.</p><button class="tbl penuh" type="button" id="p-cuaca">Lihat cuacanya</button></div>
+    </div>
+    <div class="kotak rel"><div class="pilih" id="kelas" role="group" aria-label="Kelas yang ditampilkan"><button type="button" data-k="0" aria-pressed="true">Semua kelas</button><button type="button" data-k="3" aria-pressed="false"><i class="titik" style="--w:#d65448"></i>Tinggi</button><button type="button" data-k="2" aria-pressed="false"><i class="titik" style="--w:#ecb83e"></i>Sedang</button><button type="button" data-k="1" aria-pressed="false"><i class="titik" style="--w:#2e9e7c"></i>Rendah</button></div></div>
+  </div>
+</section>
+
+<section class="lebar" id="edukasi">
+  <div class="kepala m-"><h2>Dari atap sampai ke keran</h2><p>Empat langkah memanfaatkan air hujan. Pilih satu untuk melihat tips dan kesalahan yang sering terjadi.</p></div>
+  <div class="edu">
+    <div class="langkah m-" id="langkah"></div>
+    <div class="kotak adegan m-" id="adegan" data-l="0" style="--t:.1s">
+      <svg viewBox="0 0 780 470" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Air hujan mengalir dari atap ke talang, saringan, tangki, lalu keran">
+        <path d="M-600 400H1400V470H-600z" fill="#b9a78f"/><path d="M-600 400H1400V412H-600z" fill="#6f9c72"/>
+        <g class="rintik" stroke="#4fa9c4" stroke-width="3" stroke-linecap="round" id="rintik"></g>
+        <path d="M146 78a30 30 0 0 1-2-60 46 46 0 0 1 78-30 58 58 0 0 1 100 22 34 34 0 0 1 12 68z" fill="#b6c6d6" transform="translate(0 14)"/>
+        <path d="M95 225H385V400H95z" fill="#fbfcfd" stroke="#8fa3b8" stroke-width="2"/><path d="M135 262h66v60h-66zM135 292h66M168 262v60" fill="#cfe3ec" stroke="#8fa3b8" stroke-width="2"/><path d="M262 285h62v115h-62z" fill="#8a6a50"/><circle cx="313" cy="345" r="4" fill="#f6e7c8"/>
+        <g class="bag l0"><path d="M60 230L232 118 418 230z" fill="#b5553f"/><path d="M92 222L232 131 382 222" fill="none" stroke="#d88169" stroke-width="3"/><path d="M50 229H432v15H50z" fill="#53647a"/><path class="alir" d="M240 134L412 236" stroke="#8fdcf0" stroke-width="6" stroke-linecap="round"/></g>
+        <g class="bag l1"><path d="M424 240V283" stroke="#53647a" stroke-width="17"/><path d="M400 283h50v46h-50z" rx="6" fill="#fbfcfd" stroke="#53647a" stroke-width="3"/><path d="M403 298h44M403 308h44M411 286v40M425 286v40M439 286v40" stroke="#a9b9cb" stroke-width="2"/><path d="M425 329v13h80" fill="none" stroke="#53647a" stroke-width="13"/><path class="alir" d="M424 246V342H505" fill="none" stroke="#8fdcf0" stroke-width="5" stroke-linecap="round"/><path d="M414 329v60" stroke="#53647a" stroke-width="6"/><circle cx="414" cy="393" r="6" fill="#8a6a50"/></g>
+        <g class="bag l2"><clipPath id="c-air"><rect x="508" y="252" width="112" height="146" rx="12"/></clipPath><rect x="504" y="248" width="120" height="152" rx="15" fill="#e4ebf2" stroke="#0f6f86" stroke-width="4"/><g clip-path="url(#c-air)"><path class="ombak" d="M440 300q15-9 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0V410H440z" fill="#4fa9c4"/></g><rect x="534" y="235" width="60" height="14" rx="5" fill="#0f6f86"/></g>
+        <g class="bag l3"><path d="M624 372h28v10" fill="none" stroke="#53647a" stroke-width="8"/><path d="M637 372v-13M629 358h16" stroke="#a3402f" stroke-width="5" stroke-linecap="round"/><path class="alir" d="M652 384v18" stroke="#4fa9c4" stroke-width="5" stroke-linecap="round"/><g class="daun"><path d="M692 400V318" stroke="#4d7d50" stroke-width="5"/><path d="M692 364q-34-4-38-34 34 0 38 34zM692 346q34-4 38-36-36 2-38 36zM692 330q-18-14-8-38 20 14 8 38z" fill="#5d9962"/></g><path d="M664 388h56l-7 26h-42z" fill="#b5553f"/></g>
+      </svg></div>
+    <div class="kotak tip m-"><div aria-live="polite"><h3 id="e-judul"></h3><ul class="poin" id="e-tips"></ul></div><div class="foto"><img id="e-foto" src="foto/talang.webp" width="1100" height="733" alt="" loading="lazy"></div></div>
+    <div class="kotak salah m-" style="--t:.1s"><h3>Kesalahan yang sering terjadi</h3><p id="e-salah"></p></div>
+  </div>
+</section>
+
+<section class="lebar" id="kualitas-air">
+  <div class="kepala m-"><h2>Untuk apa air hujannya dipakai?</h2><p>Air hujan bisa tercemar saat melewati atap, talang, dan tangki. Makin dekat ke tubuh, makin banyak tahap pengolahannya.</p></div>
+  <div class="mutu"><div class="langkah m-" id="guna"></div>
+    <div class="kotak pipa m-" style="--t:.1s"><canvas id="pipa" aria-hidden="true"></canvas><div aria-live="polite"><ol class="tahap" id="tahap"></ol><p class="catat" id="q-catat"></p></div></div></div>
+</section>
+
+<section class="lebar" id="resapan">
+  <div class="kepala m-"><h2>Ke mana sisa air dialirkan?</h2><p>Saat tangki penuh, luapannya bisa diarahkan ke tanah. Pilih kondisi lahan Anda.</p></div>
+  <div class="resap">
+    <div class="kotak a m-"><div><span class="lab">Luas lahan</span><div class="opsi" id="luas"><button type="button" data-v="sempit" aria-pressed="true">Pekarangan sempit</button><button type="button" data-v="sedang" aria-pressed="false">Halaman sedang</button><button type="button" data-v="luas" aria-pressed="false">Lahan luas atau lapangan</button></div></div><div><span class="lab">Jenis tanah</span><div class="opsi" id="tanah"><button type="button" data-v="gembur" aria-pressed="true">Gembur atau berpasir</button><button type="button" data-v="lempung" aria-pressed="false">Lempung padat</button></div></div><ul class="poin" id="s-catat"></ul><p class="kecil redup">Ini gambaran awal untuk edukasi. Lokasi pembangunan perlu mempertimbangkan kondisi tanah dan lingkungan.</p></div>
+    <div class="kotak b m-" style="--t:.1s"><canvas id="lahan" aria-hidden="true"></canvas><div aria-live="polite"><h3 id="s-judul"></h3><p id="s-isi"></p><span class="cip">Kolam retensi atau embung</span><span class="cip">Saluran dan parit resapan</span><span class="cip">Ruang terbuka hijau</span></div></div>
+    <div class="kotak f m-"><div class="foto"><img src="foto/resap.webp" width="1100" height="825" alt="Sumur resapan berdinding bata yang sedang dibangun" loading="lazy"></div><h3>Sumur resapan</h3><p>Menahan limpasan sementara, lalu meresapkannya lewat dinding dan dasar sumur. Cocok di area yang sesuai.</p></div>
+    <div class="kotak f m-" style="--t:.08s"><svg viewBox="0 0 320 168" aria-hidden="true"><path d="M0 46H320V168H0z" fill="#c9b79e"/><path d="M0 40H320V50H0z" fill="#6f9c72"/><g fill="#8a6a50"><path d="M62 44h24v96q-12 10-24 0zM148 44h24v96q-12 10-24 0zM234 44h24v96q-12 10-24 0z"/></g><g class="alir" stroke="#4fa9c4" stroke-width="5" stroke-linecap="round"><path d="M74 8V130M160 8V130M246 8V130"/></g><g fill="#5d9962"><circle cx="69" cy="104" r="5"/><circle cx="79" cy="122" r="5"/><circle cx="155" cy="112" r="5"/><circle cx="166" cy="92" r="5"/><circle cx="241" cy="118" r="5"/><circle cx="251" cy="98" r="5"/></g></svg><h3>Lubang biopori</h3><p>Lubang tegak di tanah yang mempercepat resapan dan dapat diisi bahan organik. Cocok untuk area terbatas.</p></div>
+    <div class="kotak f m-" style="--t:.16s"><div class="foto"><img src="foto/siram.webp" width="1100" height="734" alt="Gembor hijau diisi air di halaman berumput" loading="lazy"></div><h3>Area resapan hijau</h3><p>Taman, halaman bertanaman, dan tanah terbuka mengurangi limpasan permukaan di sekitar rumah.</p></div>
+    <p class="redup" style="grid-column:1/-1;max-width:62em">Sebelum membuat sumur resapan, periksa jenis tanah, muka air tanah, kondisi bangunan, serta jarak dari septic tank dan sumber air bersih. Jangan alirkan air tercemar ke fasilitas resapan.</p>
+  </div>
+</section>
+
+<section class="lebar" id="sponge-city">
+  <div class="kepala m-"><h2>Sponge City, kota yang menyerap hujan</h2><p>Beton dan aspal membuat air sulit meresap, sehingga mengalir di permukaan dan menambah risiko genangan. Sponge City memakai infrastruktur hijau untuk meniru cara alam mengelola hujan.</p></div>
+  <ul class="gal">
+    <li class="m-"><svg class="bingkai" viewBox="0 0 260 212" role="img" aria-label="Taman hujan dengan pepohonan dan rumput"><clipPath id="c-gal"><path d="M1 15Q1 1 15 1H72q8 0 12 10t13 10H163q9 0 13-10t12-10H245q14 0 14 14V197q0 14-14 14H15Q1 211 1 197z"/></clipPath><image href="foto/taman2.webp" x="1" y="1" width="258" height="210" preserveAspectRatio="xMidYMid slice" clip-path="url(#c-gal)"/><path d="M1 15Q1 1 15 1H72q8 0 12 10t13 10H163q9 0 13-10t12-10H245q14 0 14 14V197q0 14-14 14H15Q1 211 1 197z" fill="none" stroke="#a9b9cb" stroke-width="1.300"/></svg><h3>Rain garden</h3><p>Taman cekung yang menerima limpasan dari sekitarnya. Tanaman dan lapisan tanah menyaring serta meresapkan air.</p></li>
+    <li class="p2 m-" style="--t:.08s"><div class="foto"><img src="foto/paving.webp" width="1100" height="733" alt="Halaman gedung dengan paving berpori" loading="lazy"></div><h3>Permeable pavement</h3><p>Perkerasan berpori yang melewatkan air ke lapisan penyimpanan di bawahnya.</p></li>
+    <li class="p3 m-" style="--t:.16s"><div class="foto"><img src="foto/embung.webp" width="1100" height="825" alt="Embung Kledung dengan gunung di belakangnya" loading="lazy"><div><p><b>Menampung</b>Menahan air sementara.</p><p><b>Menyimpan</b>Air bisa dimanfaatkan kembali.</p></div></div><h3>Retention pond</h3><p>Kolam yang menampung hujan dan limpasan kawasan, sekaligus mengendalikan debit aliran.</p></li>
+    <li class="p4"><ul><li class="m-" style="--t:.24s"><div class="foto"><img src="foto/atap.webp" width="1100" height="825" alt="Taman di atap gedung balai kota Chicago" loading="lazy"></div><h3>Green roof</h3><p>Atap bertanaman yang menahan sebagian hujan dan memperlambat limpasan.</p></li><li class="m-" style="--t:.3s"><div class="foto"><img src="foto/banjir.webp" width="1100" height="779" alt="Perahu warna-warni di jalan yang terendam banjir" loading="lazy"></div><h3>Batasnya</h3><p>Limpasan berkurang, tetapi banjir tidak dijamin hilang sepenuhnya.</p></li></ul></li>
+  </ul>
+  <ol class="alur m-"><canvas id="alur" aria-hidden="true"></canvas><li><b>Air hujan</b><span>Turun ke kawasan perkotaan</span></li><li><b>Fasilitas hijau</b><span>Taman hujan dan atap hijau</span></li><li><b>Penyimpanan</b><span>Kolam retensi dan lapisan bawah tanah</span></li><li><b>Pemanfaatan</b><span>Resapan dan penggunaan kembali</span></li></ol>
+</section>
+
+<div class="ajak lebar" id="ajak"><canvas aria-hidden="true"></canvas><div><h2>Berapa liter yang lewat dari atap Anda?</h2><p>Masukkan luas atap dan curah hujan, lalu lihat tangki yang pas untuk rumah Anda.</p><div class="baris"><a class="tbl penuh" href="#hitung">Hitung sekarang</a><a class="tbl" href="#cuaca">Cek cuaca</a></div></div></div>
+</main>
+
+<footer class="lebar">
+  <div class="kotak"><h3>Sumber data</h3><ul class="tabel"><li><span>Cuaca dan prakiraan hujan</span><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></li><li><span>Kerawanan banjir</span><a href="https://inarisk.bnpb.go.id/" target="_blank" rel="noopener">InaRISK BNPB</a></li><li><span>Peringatan cuaca resmi</span><a href="https://www.bmkg.go.id/" target="_blank" rel="noopener">BMKG</a></li><li><span>Arahan evakuasi</span><span>BPBD setempat</span></li></ul></div>
+  <nav aria-label="Kaki halaman"><b>Halaman</b><a href="#hitung">Kalkulator</a><a href="#cuaca">Curah hujan</a><a href="#edukasi">Edukasi</a><a href="#kualitas-air">Kualitas air</a><a href="#resapan">Resapan</a></nav>
+  <div class="tim"><a class="logo" href="#beranda"><svg style="color:var(--aksen)" aria-hidden="true"><use href="#tetes"/></svg>Tadah Hujan</a><div class="baris"><a class="bulat" href="#hitung" aria-label="Kalkulator"><svg><use href="#i-hitung"/></svg></a><a class="bulat" href="#cuaca" aria-label="Curah hujan"><svg><use href="#i-hujan"/></svg></a><a class="bulat" href="#peta" aria-label="Peta banjir"><svg><use href="#i-peta"/></svg></a><button class="bulat jeda" type="button" aria-label="Jeda animasi"><svg><use href="#i-jeda"/></svg></button></div><p class="kecil redup">Informasi di sini bersifat pendukung. Untuk peringatan cuaca dan arahan evakuasi, ikuti BMKG dan BPBD setempat.</p><p class="kecil redup" style="border:0">© 2026 SIAGA HUJAN</p></div>
+  <details><summary>Kredit foto</summary><p>Semua foto dari Wikimedia Commons, diperkecil dan dipotong.</p><ul><li><a href="https://commons.wikimedia.org/wiki/File:Rainwater_harvesting_tank_(5981896147).jpg" target="_blank" rel="noopener">Rainwater harvesting tank (5981896147)</a>, SuSanA Secretariat, CC BY 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Red_rain_barrel.jpg" target="_blank" rel="noopener">Red rain barrel</a>, Cornellrockey, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Rain_garden_overview.jpg" target="_blank" rel="noopener">Rain garden overview</a>, Rogersoh, CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Floods_in_Raya_Bintara_Rd._(1_January_2020).jpg" target="_blank" rel="noopener">Floods in Raya Bintara Rd. (1 January 2020)</a>, Fikri RA, CC BY 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Cerminan_Air_Hujan.jpg" target="_blank" rel="noopener">Cerminan Air Hujan</a>, WendyPratama, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Roof_gutter_under_cloudy_sky_with_water_downspout_on_a_building.jpg" target="_blank" rel="noopener">Roof gutter under cloudy sky with water downspout on a building</a>, Shixart1985, CC BY 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Rain_drops_on_leaf.jpg" target="_blank" rel="noopener">Rain drops on leaf</a>, Saifur rahman 83, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Variety_of_water_storage_tanks_and_rainwater_harvesting_equipment_(4481563848).jpg" target="_blank" rel="noopener">Variety of water storage tanks and rainwater harvesting equipment (4481563848)</a>, SuSanA Secretariat, CC BY 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Watering_plants_with_a_green_watering_can_during_a_sunny_day_in_a_garden_setting.jpg" target="_blank" rel="noopener">Watering plants with a green watering can during a sunny day in a garden setting</a>, Shixart1985, CC BY 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Infiltration_well_(6620075023).jpg" target="_blank" rel="noopener">Infiltration well (6620075023)</a>, SuSanA Secretariat, CC BY 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:NORA_Rain_Garden,_O_C_Haley_at_Terpsichore,_New_Orleans,_2_June_2026_02.jpg" target="_blank" rel="noopener">NORA Rain Garden, O C Haley at Terpsichore, New Orleans, 2 June 2026 02</a>, Infrogmation, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Permeable_paving.JPG" target="_blank" rel="noopener">Permeable paving</a>, Alexander Henriksen, CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Embung_Kledung_from_Temanggung_Jawa_Tengah.jpg" target="_blank" rel="noopener">Embung Kledung from Temanggung Jawa Tengah</a>, Tursiti13, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:20080708_Chicago_City_Hall_Green_Roof.JPG" target="_blank" rel="noopener">20080708 Chicago City Hall Green Roof</a>, TonyTheTiger, CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Transportasi_saat_Banjir.jpg" target="_blank" rel="noopener">Transportasi saat Banjir</a>, Andaru firmansyah, CC BY-SA 4.0</li></ul></details>
+</footer>
+<script src="data-peta.js"></script>
+<script src="skrip.js"></script>
+</body>
+</html>
